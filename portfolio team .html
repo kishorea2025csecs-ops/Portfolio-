@@ -1,0 +1,159 @@
+<!DOCTYPE html><html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>White Devil | Hackathon Team</title>  <!-- Google Fonts (Royal / Premium Look) -->  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      color: #ffffff;
+      min-height: 100vh;
+      background: url('https://images.unsplash.com/photo-1548095115-45697e33d2a1') no-repeat center center/cover;
+      overflow-x: hidden;
+    }
+
+    /* Dark overlay for premium look */
+    body::before {
+      content: "";
+      position: fixed;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.75);
+      z-index: -1;
+    }
+
+    header {
+      text-align: center;
+      padding: 60px 20px;
+    }
+
+    header h1 {
+      font-family: 'Cinzel', serif;
+      font-size: 3.5rem;
+      letter-spacing: 4px;
+      color: #e0e0e0;
+    }
+
+    header p {
+      margin-top: 10px;
+      font-size: 1.2rem;
+      color: #bbbbbb;
+    }
+
+    section {
+      padding: 60px 20px;
+      max-width: 1100px;
+      margin: auto;
+    }
+
+    .team {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 30px;
+    }
+
+    .card {
+      background: rgba(255, 255, 255, 0.08);
+      backdrop-filter: blur(10px);
+      border-radius: 15px;
+      padding: 25px;
+      text-align: center;
+      transition: transform 0.4s, box-shadow 0.4s;
+    }
+
+    .card:hover {
+      transform: translateY(-12px) scale(1.03);
+      box-shadow: 0 20px 40px rgba(0,0,0,0.6);
+    }
+
+    .card h3 {
+      font-family: 'Cinzel', serif;
+      font-size: 1.4rem;
+      margin-bottom: 8px;
+      color: #ffffff;
+    }
+
+    .card span {
+      font-size: 0.95rem;
+      color: #d1d1d1;
+    }
+
+    footer {
+      text-align: center;
+      padding: 30px 20px;
+      font-size: 0.9rem;
+      color: #aaaaaa;
+    }
+
+    /* Floating keyboard effect */
+    .key {
+      position: absolute;
+      font-family: monospace;
+      color: rgba(255, 255, 255, 0.15);
+      font-size: 18px;
+      animation: float 12s linear infinite;
+      user-select: none;
+    }
+
+    @keyframes float {
+      from {
+        transform: translateY(100vh);
+      }
+      to {
+        transform: translateY(-120vh);
+      }
+    }
+  </style></head>
+<body>  <header>
+    <h1>WHITE DEVIL</h1>
+    <p>Hackathon Team | Innovate • Build • Dominate</p>
+  </header>  <section>
+    <h2 style="text-align:center; font-family:'Cinzel', serif; margin-bottom:40px;">Our Team</h2>
+    <div class="team">
+      <div class="card">
+        <h3>Kishore A</h3>
+        <span>Team Lead</span>
+      </div>
+      <div class="card">
+        <h3>Kailashwar</h3>
+        <span>Manager</span>
+      </div>
+      <div class="card">
+        <h3>Dewanash Singh</h3>
+        <span>Frontend Developer</span>
+      </div>
+      <div class="card">
+        <h3>Saghana</h3>
+        <span>Presenter</span>
+      </div>
+      <div class="card">
+        <h3>Yashwanthi</h3>
+        <span>Designer</span>
+      </div>
+    </div>
+  </section>  <footer>
+    © 2026 White Devil Team | Built for Hackathon Excellence
+  </footer>  <!-- Floating hacker keys -->  <script>
+    const keys = "01{}[]<>/;:$#@*";
+
+    function createKey() {
+      const span = document.createElement('span');
+      span.classList.add('key');
+      span.textContent = keys[Math.floor(Math.random() * keys.length)];
+      span.style.left = Math.random() * window.innerWidth + 'px';
+      span.style.fontSize = Math.random() * 20 + 12 + 'px';
+      span.style.animationDuration = Math.random() * 8 + 6 + 's';
+      document.body.appendChild(span);
+
+      setTimeout(() => {
+        span.remove();
+      }, 14000);
+    }
+
+    setInterval(createKey, 150);
+  </script></body>
+</html>
